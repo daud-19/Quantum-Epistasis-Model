@@ -33,7 +33,7 @@ The repository provides implementations for:
 
 ## Reproducibility
 
-The principal experimental configuration uses random seed 42, pairwise phase interactions (R = 2), and a maximum circuit depth of 15. The training, validation, and test partitions contain 5,734, 1,636, and 822 genotypes, respectively.
+The principal experimental configuration uses pairwise phase interactions (R = 2) and a maximum circuit depth of 15. The training, validation, and test partitions contain 5,734, 1,636, and 822 genotypes, respectively.
 
 ## Reference
 
