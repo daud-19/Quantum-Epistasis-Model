@@ -27,7 +27,7 @@ The repository provides implementations for:
 - QEM circuit construction and supervised training.
 - Progressive layerwise and direct optimization.
 - Fitness prediction under limited training-data availability.
-- Classical Walsh OLS and LASSO regression.
+- Classical Walsh OLS and LASSO regression, and a Non-Linear model MoCHI.
 - Walsh spectral analysis and higher-order truncation.
 - Phase-interaction-order ablation.
 
